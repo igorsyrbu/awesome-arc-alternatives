@@ -73,6 +73,7 @@ Sorted by name. The Platforms column lists where each browser runs or is announc
 | Vane | WebKit | macOS, iOS | MIT | [vane.so](https://vane.so/) | [notnaki/vane](https://github.com/notnaki/vane) |
 | Viola | Chromium | Windows, macOS, Linux, iOS, Android | Unknown | [violabrowser.com](https://violabrowser.com/) | — |
 | woven | Chromium (fork) | Windows, macOS, Linux | GPL-3.0-or-later | [wovenbrowser.com](https://wovenbrowser.com/) | [MartinPTielemans/woven](https://github.com/MartinPTielemans/woven) |
+| Wabima | Firefox ESR (Gecko) | Windows, Linux | MPL-2.0 | [wabima.xyz](https://wabima.xyz/) | — |
 | Wren | Chromium | macOS | MPL-2.0 | [wrenbrowser.com](https://wrenbrowser.com/) | [MultiboxLabs/wren-browser](https://github.com/MultiboxLabs/wren-browser) |
 | Xelium | Chromium (fork) | macOS | GPL-3.0 | — | [minervanet/xelium-macos](https://github.com/minervanet/xelium-macos) |
 | Yab | WebKit + Chromium | macOS, iOS, Android | Apache-2.0 | [yetanotherbrowser.com](https://yetanotherbrowser.com/) | [yetanotherbrowser/yab](https://github.com/yetanotherbrowser/yab) |
