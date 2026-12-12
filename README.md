@@ -95,6 +95,7 @@ Not ready to switch browsers? These extensions bring Arc habits, like spaces, fa
 | Extension | Browser | License | Website | GitHub |
 | --- | --- | --- | --- | --- |
 | arc-next | Chrome | MIT | [talkwithkeyboard.github.io/arc-next](https://talkwithkeyboard.github.io/arc-next/) | [TalkWIthKeyboard/arc-next](https://github.com/TalkWIthKeyboard/arc-next) |
+| Stackboard | Chrome, Edge | MIT | [getstackboard.com](https://getstackboard.com/) | [swole/stackboard](https://github.com/swole/stackboard) |
 <!-- extensions:end -->
 
 Missing an extension? [Add it](CONTRIBUTING.md#add-an-extension).
