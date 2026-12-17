@@ -42,6 +42,7 @@ Sorted by name. The Platforms column lists where each browser runs or is announc
 | Crest | Chromium + WebKit | macOS, iOS | MPL-2.0 | [crestbrowser.com](https://crestbrowser.com/) | [crest-browser/Crest](https://github.com/crest-browser/Crest) |
 | Darni | Chromium (fork) | macOS | Apache-2.0 | [darni.imara.ae](https://darni.imara.ae/) | [judioo/darni](https://github.com/judioo/darni) |
 | Dia | Chromium | Windows, macOS | Closed | [diabrowser.com](https://www.diabrowser.com/) | — |
+| Drift | — | Windows, macOS | Unknown | [driftbrowser.github.io](https://driftbrowser.github.io/) | — |
 | Firn | WebKit | macOS | Unknown | [firnbrowser.com](https://firnbrowser.com/) | — |
 | Flecha | Chromium (fork) | macOS | MIT | [flecha.dev](https://flecha.dev/) | [lucianodiisouza/flecha-browser](https://github.com/lucianodiisouza/flecha-browser) |
 | Flux | Chromium (fork) | macOS | MPL-2.0 | [flux-browser.com](https://flux-browser.com/) | [steeven-th/flux](https://github.com/steeven-th/flux) |
