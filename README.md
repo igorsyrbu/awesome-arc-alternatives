@@ -38,7 +38,7 @@ Sorted by name. The Platforms column lists where each browser runs or is announc
 | camber | Chromium (Electron) | Windows, macOS, Linux | GPL-3.0 | [yuvrajangadsingh.com/camber](https://www.yuvrajangadsingh.com/camber) | [yuvrajangadsingh/camber](https://github.com/yuvrajangadsingh/camber) |
 | Click | WebKit | macOS | Unknown | [clickbrowser.app](https://clickbrowser.app/) | — |
 | Compass | Chromium (fork) | Windows, macOS, Linux, iOS, Android | BSD-3-Clause | [compassbrowser.org](https://compassbrowser.org/) | [Compass-Browser/Compass](https://github.com/Compass-Browser/Compass) |
-| Cra | Chromium (CEF) | macOS, iOS | MIT | [crabrowser.app](https://crabrowser.app/) | [VictorKildahl/cra](https://github.com/VictorKildahl/cra) |
+| Cra | Chromium | macOS, iOS | MIT | [crabrowser.app](https://crabrowser.app/) | [VictorKildahl/cra](https://github.com/VictorKildahl/cra) |
 | Crest | Chromium + WebKit | macOS, iOS | MPL-2.0 | [crestbrowser.com](https://crestbrowser.com/) | [crest-browser/Crest](https://github.com/crest-browser/Crest) |
 | Darni | Chromium (fork) | macOS | Apache-2.0 | [darni.imara.ae](https://darni.imara.ae/) | [judioo/darni](https://github.com/judioo/darni) |
 | Dia | Chromium | Windows, macOS | Closed | [diabrowser.com](https://www.diabrowser.com/) | — |
