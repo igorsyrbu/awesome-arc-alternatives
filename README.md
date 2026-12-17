@@ -54,6 +54,7 @@ Sorted by name. The Platforms column lists where each browser runs or is announc
 | Magnetite | Chromium (CEF) | Windows, macOS, Linux, iOS | EUPL-1.2 | [magnetitebrowser.org](https://magnetitebrowser.org/) | [magnetite-browser/magnetite](https://github.com/magnetite-browser/magnetite) |
 | Meridian | Chromium (fork) | Windows, macOS | MIT | [meridianbrowser.app](https://meridianbrowser.app) | [Undermove/meridian-browser](https://github.com/Undermove/meridian-browser) |
 | Mise | Chromium (Electron) | Windows, macOS, Linux | GPL-3.0 | [rakosn1cek.github.io/Mise-browser](https://rakosn1cek.github.io/Mise-browser) | [Rakosn1cek/Mise-browser](https://github.com/Rakosn1cek/Mise-browser) |
+| Muna | WebKit | macOS | Closed | [muna.byfluid.studio](https://muna.byfluid.studio/) | — |
 | Nook | WebKit | macOS | GPL-3.0 | [browsewithnook.com](https://browsewithnook.com/) | [nook-browser/Nook](https://github.com/nook-browser/Nook) |
 | Ode | Chromium + WebKit | macOS | MPL-2.0 | [odebrowser.com](https://odebrowser.com/) | [swissyai/odebrowser](https://github.com/swissyai/odebrowser) |
 | OpenArch | Chromium (fork) + WebKit | macOS, iOS | MIT | [openarch.app](https://openarch.app/) | [dpfaffenbauer/OpenArch](https://github.com/dpfaffenbauer/OpenArch) |
