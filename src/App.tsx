@@ -73,7 +73,8 @@ const ARC_END = new Date(2026, 11, 22)
 const TIMELINE = [
   { date: "2026-10-22", label: "Oct 22", text: "No new Arc accounts" },
   { date: "2026-11-23", label: "Nov 23", text: "Arc Search AI features off, no sync" },
-  { date: "2026-12-22", label: "Dec 22", text: "Arc stops working. Accounts deleted within 30 days", final: true },
+  { date: "2026-12-22", label: "Dec 22", text: "Arc stops working. Accounts deleted within 30 days", pastText: "Arc stopped working", redUntilPast: true },
+  { date: "2027-01-21", label: "Jan 21", text: "All accounts are deleted", final: true },
 ]
 
 export default function App() {
@@ -253,11 +254,12 @@ function Timeline() {
           className={cn(
             "absolute top-1.5 -left-1 size-[7px] rounded-full bg-faint md:-top-1 md:left-0",
             past && "bg-foreground",
-            t.final && "bg-brand",
+            t.redUntilPast && past && "bg-muted-foreground",
+            (t.final || (t.redUntilPast && !past)) && "bg-brand",
           )}
         />
         <time className="mb-0.5 block font-mono text-[13px] font-medium text-foreground">{t.label}</time>
-        {t.text}
+        {past && t.pastText ? t.pastText : t.text}
         {showNow && i === from && <span className="md:hidden">{dot}</span>}
       </li>
     )
@@ -274,7 +276,7 @@ function Timeline() {
   )
 
   return (
-    <ol className="relative mt-11 ml-[3px] grid border-l md:ml-0 md:grid-cols-3 md:border-t md:border-l-0">
+    <ol className="relative mt-11 ml-[3px] grid border-l md:ml-0 md:grid-cols-4 md:border-t md:border-l-0">
       {items}
       {now}
     </ol>
