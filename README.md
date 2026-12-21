@@ -67,6 +67,7 @@ Sorted by name. The Platforms column lists where each browser runs or is announc
 | Quo | WebKit | macOS, iOS | MIT | [quobrowser.com](https://quobrowser.com/) | [razegrowth/Quo](https://github.com/razegrowth/Quo) |
 | Refactor | Chromium (fork) | macOS, Linux | Closed | [refactorbrowser.com](https://refactorbrowser.com/) | — |
 | Refrax | WebKit + Chromium | macOS | GPL-3.0 | [kagerou.glass/refrax](https://kagerou.glass/refrax/) | [kageroumado/refrax-browser](https://github.com/kageroumado/refrax-browser) |
+| Reun | Chromium (Electron) | macOS | Closed | [reun.dev](https://reun.dev/) | — |
 | Sailfish | Chromium (fork) | macOS, iOS | Apache-2.0 | [sail.fish](https://www.sail.fish/) | [SailfishBrowser/macOS](https://github.com/SailfishBrowser/macOS) |
 | Search | WebKit | macOS, iOS | MIT | [searchbrowser.app](https://searchbrowser.app/) | [driceroland/Search](https://github.com/driceroland/Search) |
 | SigmaOS | WebKit | macOS | Closed | [sigmaos.com](https://sigmaos.com/) | — |
