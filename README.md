@@ -44,6 +44,7 @@ Sorted by name. The Platforms column lists where each browser runs or is announc
 | Darni | Chromium (fork) | macOS | Apache-2.0 | [darni.imara.ae](https://darni.imara.ae/) | [judioo/darni](https://github.com/judioo/darni) |
 | Dia | Chromium | Windows, macOS | Closed | [diabrowser.com](https://www.diabrowser.com/) | — |
 | Drift | — | Windows, macOS | Unknown | [driftbrowser.github.io](https://driftbrowser.github.io/) | [haaardikkk/drift-macos](https://github.com/haaardikkk/drift-macos) |
+| Elaris | Ladybird | macOS, Linux | GPL-3.0-only | [elarisbrowser.com](https://www.elarisbrowser.com/) | [obliqueco/elaris](https://github.com/obliqueco/elaris) |
 | Firn | WebKit | macOS | Unknown | [firnbrowser.com](https://firnbrowser.com/) | — |
 | Flecha | Chromium (fork) | macOS | MIT | [flecha.dev](https://flecha.dev/) | [lucianodiisouza/flecha-browser](https://github.com/lucianodiisouza/flecha-browser) |
 | Flux | Chromium (fork) | macOS | MPL-2.0 | [flux-browser.com](https://flux-browser.com/) | [steeven-th/flux](https://github.com/steeven-th/flux) |
