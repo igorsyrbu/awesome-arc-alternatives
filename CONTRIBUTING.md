@@ -11,7 +11,7 @@ Add one row, in alphabetical order:
 ```
 
 - **Browser:** the plain name, no link.
-- **Engine:** `Chromium`, `WebKit`, `Firefox (Gecko)`, or a mix. Add detail in brackets, like `Chromium (Electron)`. Write `(likely)` or `(unconfirmed)` when the project does not say.
+- **Engine:** `Chromium`, `WebKit`, `Firefox (Gecko)`, `Ladybird`, or a mix. Add detail in brackets, like `Chromium (Electron)`. Write `(likely)` or `(unconfirmed)` when the project does not say.
 - **Platforms:** where the browser runs, as stated on its website or GitHub repo, comma-separated: `Windows`, `macOS`, `Linux`, `iOS` or `Android`, in any order; the page lists macOS first. A browser can support more than one. iOS covers iPhone and iPad. Write `—` if neither the website nor the repo names a platform.
 - **License:** plain text, like `MIT` or `GPL-3.0`. Use `Closed` for closed source, or `Unknown` if you can't tell.
 - **Website:** link to the official website. Write `—` if there is none.

@@ -2,7 +2,7 @@
 // at build time, so to add or change an entry, edit README.md only.
 import readme from "../../README.md?raw"
 
-export type Family = "Chromium" | "WebKit" | "Gecko" | "Mixed" | "Other"
+export type Family = "Chromium" | "WebKit" | "Gecko" | "Ladybird" | "Mixed" | "Other"
 export type OS = "Windows" | "macOS" | "Linux" | "iOS" | "Android"
 export type ExtensionBrowser = "Chrome" | "Firefox" | "Edge" | "Safari"
 
@@ -32,7 +32,7 @@ export interface Extension extends RepoStats {
   license: string
 }
 
-export const ENGINES: Family[] = ["Chromium", "WebKit", "Gecko", "Mixed", "Other"]
+export const ENGINES: Family[] = ["Chromium", "WebKit", "Gecko", "Ladybird", "Mixed", "Other"]
 export const OSES: OS[] = ["macOS", "Windows", "Linux", "iOS", "Android"] // display order
 export const EXTENSION_BROWSERS: ExtensionBrowser[] = ["Chrome", "Firefox", "Edge", "Safari"] // display order
 
@@ -51,6 +51,7 @@ function familiesOf(engine: string): Family[] {
   if (chromium) return ["Chromium"]
   if (webkit) return ["WebKit"]
   if (/Gecko|Firefox/.test(engine)) return ["Gecko"]
+  if (/Ladybird/.test(engine)) return ["Ladybird"]
   return ["Other"]
 }
 
