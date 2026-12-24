@@ -63,6 +63,7 @@ Sorted by name. The Platforms column lists where each browser runs or is announc
 | Ora | WebKit | macOS | GPL-3.0 | — | [the-ora/browser](https://github.com/the-ora/browser) |
 | Orion | WebKit | macOS, iOS | Closed | [orionbrowser.com](https://orionbrowser.com/) | — |
 | Ortix | WebKit | macOS | Closed | [systembionic.com/ortix](https://systembionic.com/ortix) | — |
+| Pane | Chromium (fork) | macOS, Windows | GPL-3.0 | [rounded.works](https://rounded.works/) | [rounded-corners/pane](https://github.com/rounded-corners/pane) |
 | Phi | Chromium (fork) | Windows, macOS | Apache-2.0 | [phibrowser.com](https://phibrowser.com/) | [phibrowser/phibrowser-mac](https://github.com/phibrowser/phibrowser-mac) |
 | Point | WebKit | macOS | Unknown | [baculinivan-web.github.io/point-browser-landing](https://baculinivan-web.github.io/point-browser-landing/) | [baculinivan-web/Point](https://github.com/baculinivan-web/Point) |
 | Polar | Chromium | Windows, macOS | Closed | [polarbrowser.com](https://polarbrowser.com/) | — |
