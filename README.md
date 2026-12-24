@@ -51,6 +51,7 @@ Sorted by name. The Platforms column lists where each browser runs or is announc
 | Halo | Chromium (fork) | macOS | Closed | [halo.oxyism.com](https://halo.oxyism.com/) | — |
 | Helium | Chromium (fork) | Windows, macOS, Linux | GPL-3.0 | [helium.computer](https://helium.computer/) | [imputnet/helium](https://github.com/imputnet/helium) |
 | Hilal Browser | Firefox ESR (Gecko) | Windows, macOS (Apple silicon), Linux, Android | MPL-2.0 | [hilal-browser.vercel.app](https://hilal-browser.vercel.app/) | [VastSea0/hilal-browser](https://github.com/VastSea0/hilal-browser) |
+| Keystone | Chromium (CEF) | macOS | MPL-2.0 | — | [insacc/keystone](https://github.com/insacc/keystone) |
 | Lilo | WebKit | macOS | MIT | [getlilo.app](https://getlilo.app/) | [Alexays/Lilo](https://github.com/Alexays/Lilo) |
 | Magnetite | Chromium (CEF) | Windows, macOS, Linux, iOS | EUPL-1.2 | [magnetitebrowser.org](https://magnetitebrowser.org/) | [magnetite-browser/magnetite](https://github.com/magnetite-browser/magnetite) |
 | Meridian | Chromium (fork) | Windows, macOS | MIT | [meridianbrowser.app](https://meridianbrowser.app) | [Undermove/meridian-browser](https://github.com/Undermove/meridian-browser) |
