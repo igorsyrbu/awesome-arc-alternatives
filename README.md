@@ -105,6 +105,7 @@ Not ready to switch browsers? These extensions bring Arc habits, like spaces, fa
 | --- | --- | --- | --- | --- |
 | arc-next | Chrome | MIT | [arcnext.cc](https://arcnext.cc/) | [TalkWIthKeyboard/arc-next](https://github.com/TalkWIthKeyboard/arc-next) |
 | Browsevo | Chrome | Closed | [browsevo.com](https://browsevo.com) | — |
+| Perch | Chrome | MIT | [chromewebstore.google.com](https://chromewebstore.google.com/detail/gjcbiohhoapmmaigfjnoacbjnbbkbegi) | [buildbyryan/perch](https://github.com/buildbyryan/perch) |
 | Stackboard | Chrome, Edge | MIT | [getstackboard.com](https://getstackboard.com/) | [swole/stackboard](https://github.com/swole/stackboard) |
 <!-- extensions:end -->
 
