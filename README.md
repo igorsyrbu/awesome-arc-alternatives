@@ -53,6 +53,7 @@ Sorted by name. The Platforms column lists where each browser runs or is announc
 | Hilal Browser | Firefox ESR (Gecko) | Windows, macOS (Apple silicon), Linux, Android | MPL-2.0 | [hilal-browser.vercel.app](https://hilal-browser.vercel.app/) | [VastSea0/hilal-browser](https://github.com/VastSea0/hilal-browser) |
 | Keystone | Chromium (CEF) | macOS | MPL-2.0 | — | [insacc/keystone](https://github.com/insacc/keystone) |
 | Lilo | WebKit | macOS | MIT | [getlilo.app](https://getlilo.app/) | [Alexays/Lilo](https://github.com/Alexays/Lilo) |
+| Loon | WebKit + Chromium (CEF) | macOS | MPL-2.0 | [loonbrowser.github.io](https://loonbrowser.github.io/) | [picturesuo/loon](https://github.com/picturesuo/loon) |
 | Magnetite | Chromium (CEF) | Windows, macOS, Linux, iOS | EUPL-1.2 | [magnetitebrowser.org](https://magnetitebrowser.org/) | [magnetite-browser/magnetite](https://github.com/magnetite-browser/magnetite) |
 | Meridian | Chromium (fork) | Windows, macOS | MIT | [meridianbrowser.app](https://meridianbrowser.app) | [Undermove/meridian-browser](https://github.com/Undermove/meridian-browser) |
 | Mise | Chromium (Electron) | Windows, macOS, Linux | GPL-3.0 | [rakosn1cek.github.io/Mise-browser](https://rakosn1cek.github.io/Mise-browser) | [Rakosn1cek/Mise-browser](https://github.com/Rakosn1cek/Mise-browser) |
